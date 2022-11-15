@@ -1,5 +1,3 @@
-# Welcome to the SellYourself wiki! 
-
 # Pour l'équipe de développement
 
 ## Normes de nommages
