@@ -1,3 +1,11 @@
+## Bienvenue sur la partie du wiki consacrée à notre équipe de développement !
+
+Vous retrouverez ici toutes les informations qui vous seront utiles pour le développement du projet.
+
+<u>Essayez de les respecter le plus possible !</u> 😄 
+
+***
+
 ## Normes de nommages
 
 ### <u>Commit</u>
