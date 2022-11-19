@@ -39,3 +39,17 @@ Créez ensuite un fichier <u>index.jsx</u> puis un fichier s'appelant comme votr
 * Pour le **nom des fichiers style** (css) écrivez les en <u>camelCase</u> (minuscule au début puis majuscule à chaque changement de mot)
 
 *<u>Exemple</u>: "Dossier: CreerAnnonce, puis fichiers: index.jsx et creerAnnonce.css"*
+
+***
+
+## Bonnes pratiques
+
+* 📚 Essayez de <u>**documenter votre code au fur et à mesure**</u> *(au moins savoir quel code fait quoi)* => Ça nous facilitera la tâche pour quand on devra la faire entièrement !
+
+* 📡 Faites des <u>commits réguliers et **CLAIR**</u> dans leurs noms
+
+* ⚙️ Faites une branche par fonctionnalité (Cf Normes de nommages), et merger la dans development une fois qu'elle est <u>entièrement finie</u> (ou avant si nécessaire mais mieux vaux éviter)
+
+* 🦠 Faites un code sécurisé tout au long du développement, aussi bien pour les utilisateurs que pour nous à resécuriser 😉 
+
+* 💎 Essayez de produire un code le plus <u>optimisé</u> mais surtout <u>**compréhensible**</u> possible pour que quelqu'un d'autre que vous puisse le comprendre, le réutiliser et le modifier ou l'adapter si besoin
