@@ -1,1 +1,1 @@
-SellYourself Team - Eloan Andre, Baptiste Bonneau, Loris Perret, Remi Regnault, Hugo Rochelle - © All rights reserved
+SellYourself Team - Eloan Andre, Baptiste, Loris Perret, Remi Regnault, Hugo Rochelle - © All rights reserved
