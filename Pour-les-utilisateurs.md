@@ -10,7 +10,7 @@ Notre équipe est composée de 5 étudiants en 2ème année de BUT Informatique 
 
 Eloan Andre: [GitHub](https://github.com/aeloan)
 
-Baptiste Bonneau: [GitHub](https://github.com/Baptiiiiste)
+Baptiste: [GitHub](https://github.com/Baptiiiiste)
 
 Loris Perret: [GitHub](https://github.com)
 
